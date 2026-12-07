@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:07:22.867Z",
+  "updatedAt": "2026-12-07T17:06:29.644Z",
   "series": {
     "valtera-ferrari-demo": [
       {
@@ -68,6 +68,10 @@
       {
         "date": "2026-12-01",
         "price": 264000
+      },
+      {
+        "date": "2026-12-07",
+        "price": 268000
       }
     ],
     "rossocorsa-296-2024": [
